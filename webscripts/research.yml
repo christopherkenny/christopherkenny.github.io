@@ -17,7 +17,7 @@
 - title: "Weakening the Voting Rights Act reduces minority representation and electoral competition"
   section: working-papers
   categories: [redistricting]
-  url: "https://imai.fas.harvard.edu/research/files/callais.pdf"
+  url: "https://arxiv.org/pdf/2612.07987"
   authors: "with Brian Zhao, Tyler Simko, and Kosuke Imai"
   abstract: "In April 2026, the US Supreme Court issued the Louisiana v. Callais decision, weakening the Voting Rights Act (VRA). We estimate the impact of the Callais decisionon minority representation and electoral competition in the US House under two scenarios: (1) congressional district boundaries are drawn in a race-blind, nonpartisan manner without complying with the pre-Callais VRA requirements and (2) both parties engage in partisan gerrymandering to maximize their seat shares without considering former VRA protections. Our analysis uses simulation algorithms to generate alternative redistricting plans under these scenarios while satisfying traditional redistricting principles and state-specific criteria. First, we show that in aggregate the pre-Callais interpretation of the VRA created similar levels of minority representation to race-blind nonpartisan redistricting, suggesting that the VRA did not create large partisan advantages. Next, we show that if states continue to aggressively gerrymander, the Callais decision is likely to benefit the Republican Party and reduce minority representation in Congress. The greatest reductions in minority representation occur in Southern states with large and geographically concentrated Black populations. Finally, these gerrymandered plans further reduce the already low levels of electoral competition in congressional elections by 24 seats on average."
 
