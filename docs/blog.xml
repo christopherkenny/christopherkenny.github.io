@@ -9,7 +9,7 @@
 <link>https://christophertkenny.com/blog.html</link>
 <atom:link href="https://christophertkenny.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Christopher T. Kenny is a Postdoctoral Research Associate at Princeton University.</description>
-<generator>quarto-1.11.4</generator>
+<generator>quarto-1.12.3</generator>
 <lastBuildDate>Thu, 14 May 2026 04:00:00 GMT</lastBuildDate>
 <item>
   <title>dais: A better way to present PDF slides</title>
@@ -232,15 +232,15 @@ font-style: inherit;">--bin</span> dais</span></code></pre></div></div>
 <ol>
 <li id="fn1"><p>You may know that I am not an expert in Rust and so much of this tool is vibe-coded. I started with a proposal document, several rounds of back-and-forth prompting until I had a proof-of-concept. Since then, I’ve been refining the interface and adding features, with hundreds of iterations of human testing.↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2026,
+</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2026,
   author = {Kenny, Christopher T.},
-  title = {`Dais`: {A} Better Way to Present {PDF} Slides},
+  title = {Dais: {A} Better Way to Present {PDF} Slides},
   date = {2026-05-14},
   url = {https://christophertkenny.com/posts/2026-05-14-introducing-dais/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
-Kenny, Christopher T. 2026. <span>“`Dais`: A Better Way to Present PDF
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
+Kenny, Christopher T. 2026. <span>“Dais: A Better Way to Present PDF
 Slides.”</span> May 14. <a href="https://christophertkenny.com/posts/2026-05-14-introducing-dais/">https://christophertkenny.com/posts/2026-05-14-introducing-dais/</a>.
 </div></div></section></div> ]]></description>
   <category>tools</category>
@@ -485,14 +485,14 @@ Figure&nbsp;15
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2026,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2026,
   author = {Kenny, Christopher T.},
   title = {Changes in {CRAN} Submissions in the Age of {LLMs}},
   date = {2026-05-11},
   url = {https://christophertkenny.com/posts/2026-05-11-cran-submissions/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2026. <span>“Changes in CRAN Submissions in the
 Age of LLMs.”</span> May 11. <a href="https://christophertkenny.com/posts/2026-05-11-cran-submissions/">https://christophertkenny.com/posts/2026-05-11-cran-submissions/</a>.
 </div></div></section></div> ]]></description>
@@ -592,14 +592,14 @@ LSP server instance started: plugin:r-lsp:r</code></pre>
 <ol>
 <li id="fn1"><p>If you don’t like this, you may need to uninstall <code>lintr</code> with <code>remove.packages('lintr')</code> and try <a href="https://jarl.etiennebacher.com/">jarl</a>. I did not see any effect of changing my Positron settings on the <code>lintr</code> warnings for my use of my preferred <code>'</code> single quotes.↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2026,
+</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2026,
   author = {Kenny, Christopher T.},
   title = {Using an {R} Language Server with {Claude} {Code}},
   date = {2026-03-08},
   url = {https://christophertkenny.com/posts/2026-03-08-r-lsp-claude/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2026. <span>“Using an R Language Server with
 Claude Code.”</span> March 8. <a href="https://christophertkenny.com/posts/2026-03-08-r-lsp-claude/">https://christophertkenny.com/posts/2026-03-08-r-lsp-claude/</a>.
 </div></div></section></div> ]]></description>
@@ -2937,14 +2937,14 @@ Downloads
 </section>
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2026,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2026,
   author = {Kenny, Christopher T.},
   title = {Packages 2025 {Wrapped}},
   date = {2026-01-07},
   url = {https://christophertkenny.com/posts/2026-01-07-software-2025/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2026" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2026. <span>“Packages 2025 Wrapped.”</span>
 January 7. <a href="https://christophertkenny.com/posts/2026-01-07-software-2025/">https://christophertkenny.com/posts/2026-01-07-software-2025/</a>.
 </div></div></section></div> ]]></description>
@@ -3008,7 +3008,7 @@ January 7. <a href="https://christophertkenny.com/posts/2026-01-07-software-2025
 <li>Collecting precinct returns by ward for the 2024 presidential and senatorial races</li>
 <li>Computing a within-party rolloff by precinct</li>
 </ol>
-<p><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B%5Ctextrm%7BVotes%7D_%7Bi,p,r=P%7D%20-%20%5Ctextrm%7BVotes%7D_%7Bi,p,r=S%7D%7D%7B%5Ctextrm%7BVotes%7D_%7Bi,p,r=P%7D%7D%20"></p>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cfrac%7B%5Ctextrm%7BVotes%7D_%7Bi,p,r=P%7D%20-%20%5Ctextrm%7BVotes%7D_%7Bi,p,r=S%7D%7D%7B%5Ctextrm%7BVotes%7D_%7Bi,p,r=P%7D%7D"></p>
 <p>For precinct <img src="https://latex.codecogs.com/png.latex?i">, party <img src="https://latex.codecogs.com/png.latex?p">, and race <img src="https://latex.codecogs.com/png.latex?r"> = <img src="https://latex.codecogs.com/png.latex?P">residential or <img src="https://latex.codecogs.com/png.latex?S">enatorial.</p>
 <ol start="3" type="1">
 <li>Computing an average rolloff by town by summing over the <img src="https://latex.codecogs.com/png.latex?i">s above.</li>
@@ -4218,17 +4218,17 @@ Note
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2025,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2025,
   author = {Kenny, Christopher T.},
-  title = {Thinking {*SMART*er} about Election Fraud in {Rockland}
+  title = {Thinking \emph{{SMART}}er about Election Fraud in {Rockland}
     {County,} {NY}},
   date = {2025-06-17},
   url = {https://christophertkenny.com/posts/2025-06-17-rockland-sare/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2025" class="csl-entry quarto-appendix-citeas">
-Kenny, Christopher T. 2025. <span>“Thinking *SMART*er about Election
-Fraud in Rockland County, NY.”</span> June 17. <a href="https://christophertkenny.com/posts/2025-06-17-rockland-sare/">https://christophertkenny.com/posts/2025-06-17-rockland-sare/</a>.
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2025" class="csl-entry quarto-appendix-citeas">
+Kenny, Christopher T. 2025. <span>“Thinking <em>SMART</em>er about
+Election Fraud in Rockland County, NY.”</span> June 17. <a href="https://christophertkenny.com/posts/2025-06-17-rockland-sare/">https://christophertkenny.com/posts/2025-06-17-rockland-sare/</a>.
 </div></div></section></div> ]]></description>
   <category>elections</category>
   <guid>https://christophertkenny.com/posts/2025-06-17-rockland-sare/</guid>
@@ -6390,14 +6390,14 @@ Downloads
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2025,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2025,
   author = {Kenny, Christopher T.},
   title = {Packages 2024 {Wrapped}},
   date = {2025-03-21},
   url = {https://christophertkenny.com/posts/2025-03-21-software-2024/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2025" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2025" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2025. <span>“Packages 2024 Wrapped.”</span> March
 21. <a href="https://christophertkenny.com/posts/2025-03-21-software-2024/">https://christophertkenny.com/posts/2025-03-21-software-2024/</a>.
 </div></div></section></div> ]]></description>
@@ -7349,14 +7349,14 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2024,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2024,
   author = {Kenny, Christopher T.},
   title = {Settings, {Keybindings,} and {Extensions} for {Positron}},
   date = {2024-06-29},
   url = {https://christophertkenny.com/posts/2024-06-29-positron-settings/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2024" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2024" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2024. <span>“Settings, Keybindings, and Extensions
 for Positron.”</span> June 29. <a href="https://christophertkenny.com/posts/2024-06-29-positron-settings/">https://christophertkenny.com/posts/2024-06-29-positron-settings/</a>.
 </div></div></section></div> ]]></description>
@@ -7981,9 +7981,7 @@ background-color: null;
 font-style: inherit;">    </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">cron</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8078,9 +8076,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">name</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8104,9 +8100,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">uses</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8140,9 +8134,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">uses</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8187,9 +8179,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">run</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8236,9 +8226,7 @@ background-color: null;
 font-style: inherit;">    </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">cron</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8329,9 +8317,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">name</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8355,9 +8341,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">uses</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8407,9 +8391,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">uses</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8455,9 +8437,7 @@ background-color: null;
 font-style: inherit;">      </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">run</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -8566,14 +8546,14 @@ font-style: inherit;">'GARGLE_KEY'</span>))</span></code></pre></div></div>
 <li id="fn1"><p>You could use something more private, but for a generic bot, public means GitHub Actions is free and can get the job done.↩︎</p></li>
 <li id="fn2"><p>This created a small issue in the bot: Several of the first set of posts were about new packages that weren’t actually new. This was because the first run of the bot was on a Windows laptop, while the second was on a Linux server. By default, <code>available.packages()</code> returns packages available for the current OS, hence the setting of <code>filters = c('CRAN', 'duplicates')</code>, which overwrites the default that filters to OS-available too.↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2024,
+</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2024,
   author = {Kenny, Christopher T.},
   title = {Making a {Scheduled} {Bot} for {Bluesky} {Social} in {R}},
   date = {2024-01-03},
   url = {https://christophertkenny.com/posts/2024-01-03-bskyr-bot/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2024" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2024" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2024. <span>“Making a Scheduled Bot for Bluesky
 Social in R.”</span> January 3. <a href="https://christophertkenny.com/posts/2024-01-03-bskyr-bot/">https://christophertkenny.com/posts/2024-01-03-bskyr-bot/</a>.
 </div></div></section></div> ]]></description>
@@ -10172,14 +10152,14 @@ font-style: inherit;">theme_bw</span>()</span></code></pre></div></div>
 <li id="fn1"><p>Dear Spotify, please do something like this next year to account late releases like <a href="https://en.wikipedia.org/wiki/1989_(Taylor's_Version)">1989 in October.</a>↩︎</p></li>
 <li id="fn2"><p>Contributions welcome!↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2023,
+</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2023,
   author = {Kenny, Christopher T.},
   title = {Packages 2023 {Wrapped}},
   date = {2023-12-21},
   url = {https://christophertkenny.com/posts/2023-12-21-cran-wrapped/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2023. <span>“Packages 2023 Wrapped.”</span>
 December 21. <a href="https://christophertkenny.com/posts/2023-12-21-cran-wrapped/">https://christophertkenny.com/posts/2023-12-21-cran-wrapped/</a>.
 </div></div></section></div> ]]></description>
@@ -10353,16 +10333,16 @@ font-style: inherit;">'#DA1884'</span></span>
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2023,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2023,
   author = {Kenny, Christopher T.},
-  title = {Making {Maps} with `Feltr`},
+  title = {Making {Maps} with Feltr},
   date = {2023-07-07},
   url = {https://christophertkenny.com/posts/2023-07-07-making-maps-with-feltr/},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
-Kenny, Christopher T. 2023. <span>“Making Maps with `Feltr`.”</span>
-July 7. <a href="https://christophertkenny.com/posts/2023-07-07-making-maps-with-feltr/">https://christophertkenny.com/posts/2023-07-07-making-maps-with-feltr/</a>.
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
+Kenny, Christopher T. 2023. <span>“Making Maps with Feltr.”</span> July
+7. <a href="https://christophertkenny.com/posts/2023-07-07-making-maps-with-feltr/">https://christophertkenny.com/posts/2023-07-07-making-maps-with-feltr/</a>.
 </div></div></section></div> ]]></description>
   <category>maps</category>
   <category>r-pkg</category>
@@ -10560,49 +10540,49 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnas-new.cls</span></span>
+font-style: inherit;">pnas-new.cls</span></span>
 <span id="cb7-5"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnas-new.bst</span></span>
+font-style: inherit;">pnas-new.bst</span></span>
 <span id="cb7-6"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnasresearcharticle.sty</span></span>
+font-style: inherit;">pnasresearcharticle.sty</span></span>
 <span id="cb7-7"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv.sty</span></span>
+font-style: inherit;">jabbrv.sty</span></span>
 <span id="cb7-8"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv-ltwa-all.ldf</span></span>
+font-style: inherit;">jabbrv-ltwa-all.ldf</span></span>
 <span id="cb7-9"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv-ltwa-en.ldf</span></span></code></pre></div></div>
+font-style: inherit;">jabbrv-ltwa-en.ldf</span></span></code></pre></div></div>
 <section id="editing-template.qmd-part-1-the-yaml" class="level3">
 <h3 class="anchored" data-anchor-id="editing-template.qmd-part-1-the-yaml">Editing <code>template.qmd</code> (Part 1: The YAML)</h3>
 <p>Once we’ve got all the files in place, it’s time to make some edits to <code>template.qmd</code> so that we can render it and see how we’re doing.</p>
@@ -10759,10 +10739,14 @@ background-color: null;
 font-style: inherit;">significance</span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">: </span><span class="ch" style="color: #20794D;
+font-style: inherit;">:</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;"> </span><span class="ch" style="color: #20794D;
 background-color: null;
 font-style: inherit;">|</span></span>
-<span id="cb21-3">  Authors must submit a 120-word maximum statement about the significance of their research paper written at a level understandable to an undergraduate educated scientist outside their field of speciality. The primary goal of the significance statement is to explain the relevance of the work in broad context to a broad readership. The significance statement appears in the paper itself and is required for all research papers.</span>
+<span id="cb21-3"><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">  Authors must submit a 120-word maximum statement about the significance of their research paper written at a level understandable to an undergraduate educated scientist outside their field of speciality. The primary goal of the significance statement is to explain the relevance of the work in broad context to a broad readership. The significance statement appears in the paper itself and is required for all research papers.</span></span>
 <span id="cb21-4"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">author_contributions</span><span class="kw" style="color: #003B4F;
@@ -10809,12 +10793,14 @@ background-color: null;
 font-style: inherit;">acknowledgements</span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">: </span><span class="ch" style="color: #20794D;
+font-style: inherit;">:</span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;">|</span><span class="at" style="color: #657422;
+font-style: inherit;"> </span><span class="ch" style="color: #20794D;
 background-color: null;
-font-style: inherit;"> </span></span>
-<span id="cb21-8">  Please include your acknowledgments here, set in a single paragraph. Please do not include any acknowledgments in the Supporting Information, or anywhere else in the manuscript.</span></code></pre></div></div>
+font-style: inherit;">| </span></span>
+<span id="cb21-8"><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">  Please include your acknowledgments here, set in a single paragraph. Please do not include any acknowledgments in the Supporting Information, or anywhere else in the manuscript.</span></span></code></pre></div></div>
 <p>As you can see, where applicable, I’m using the instructions as the placeholder text where applicable. This has the benefit of keeping the end-user instructions near the end user without them having to deep dive into the original LaTeX template.</p>
 <p>The bad news: that was the easy part. The good news: the next part walks you through the hard part.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -11021,17 +11007,17 @@ background-color: null;
 font-style: inherit;"> </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> twocolumn</span></span>
+font-style: inherit;">twocolumn</span></span>
 <span id="cb28-4"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;"> </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> twoside</span></span>
+font-style: inherit;">twoside</span></span>
 <span id="cb28-5"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">documentclass</span><span class="kw" style="color: #003B4F;
@@ -11130,17 +11116,17 @@ background-color: null;
 font-style: inherit;"> </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> twocolumn</span></span>
+font-style: inherit;">twocolumn</span></span>
 <span id="cb32-4"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;"> </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> twoside</span></span></code></pre></div></div>
+font-style: inherit;">twoside</span></span></code></pre></div></div>
 <p>That’s it for that file. Now we just have to let the <code>_extension.yml</code> file know we have it, like we did for the class files above.</p>
 <p>Look for the lines we edited before and below it we’ll add a <code>template-partials</code> section to indicate that we have this file.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33" style="background: #f1f3f5;"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb33-1"><span class="at" style="color: #657422;
@@ -11174,49 +11160,49 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnas-new.cls</span></span>
+font-style: inherit;">pnas-new.cls</span></span>
 <span id="cb33-5"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnas-new.bst</span></span>
+font-style: inherit;">pnas-new.bst</span></span>
 <span id="cb33-6"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnasresearcharticle.sty</span></span>
+font-style: inherit;">pnasresearcharticle.sty</span></span>
 <span id="cb33-7"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv.sty</span></span>
+font-style: inherit;">jabbrv.sty</span></span>
 <span id="cb33-8"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv-ltwa-all.ldf</span></span>
+font-style: inherit;">jabbrv-ltwa-all.ldf</span></span>
 <span id="cb33-9"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> jabbrv-ltwa-en.ldf</span></span>
+font-style: inherit;">jabbrv-ltwa-en.ldf</span></span>
 <span id="cb33-10"><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">      </span><span class="fu" style="color: #4758AB;
@@ -11230,9 +11216,7 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="st" style="color: #20794D;
+font-style: inherit;">- </span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"partials/doc-class.tex"</span></span></code></pre></div></div>
 </section>
@@ -11377,9 +11361,7 @@ background-color: null;
 font-style: inherit;">  </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="fu" style="color: #4758AB;
+font-style: inherit;">- </span><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">id</span><span class="kw" style="color: #003B4F;
 background-color: null;
@@ -11695,9 +11677,7 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="st" style="color: #20794D;
+font-style: inherit;">- </span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"partials/doc-class.tex"</span></span>
 <span id="cb51-3"><span class="at" style="color: #657422;
@@ -11705,9 +11685,7 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="st" style="color: #20794D;
+font-style: inherit;">- </span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"partials/_affiliation.tex"</span></span>
 <span id="cb51-4"><span class="at" style="color: #657422;
@@ -11715,9 +11693,7 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;"> </span><span class="st" style="color: #20794D;
+font-style: inherit;">- </span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"partials/title.tex"</span></span></code></pre></div></div>
 <p>Now, a minute ago, we did the hard work for the equal contributors, so we can add in some code to indicate the equal authors too in the template:</p>
@@ -12333,9 +12309,9 @@ background-color: null;
 font-style: inherit;">        </span><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
-font-style: inherit;">-</span><span class="at" style="color: #657422;
+font-style: inherit;">- </span><span class="at" style="color: #657422;
 background-color: null;
-font-style: inherit;"> pnas.lua</span></span></code></pre></div></div>
+font-style: inherit;">pnas.lua</span></span></code></pre></div></div>
 <p>and</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb76" style="background: #f1f3f5;"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb76-1"><span class="at" style="color: #657422;
 background-color: null;
@@ -12371,14 +12347,14 @@ font-style: inherit;"> styles.css</span></span></code></pre></div></div>
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{kenny2023,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{kenny2023,
   author = {Kenny, Christopher T.},
   title = {Creating {Quarto} {Journal} {Article} {Templates}},
   date = {2023-07-01},
   url = {https://christopherkenny/posts/2023-07-01-creating-quarto-journal-articles},
   langid = {en}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kenny2023" class="csl-entry quarto-appendix-citeas">
 Kenny, Christopher T. 2023. <span>“Creating Quarto Journal Article
 Templates.”</span> July 1. <a href="https://christopherkenny/posts/2023-07-01-creating-quarto-journal-articles">https://christopherkenny/posts/2023-07-01-creating-quarto-journal-articles</a>.
 </div></div></section></div> ]]></description>

@@ -18,7 +18,7 @@
   section: working-papers
   categories: [redistricting]
   url: "https://arxiv.org/pdf/2612.07987"
-  authors: "with Brian Zhao, Tyler Simko, and Kosuke Imai"
+  authors: "with Brian Zhou, Tyler Simko, and Kosuke Imai"
   abstract: "In April 2026, the US Supreme Court issued the Louisiana v. Callais decision, weakening the Voting Rights Act (VRA). We estimate the impact of the Callais decisionon minority representation and electoral competition in the US House under two scenarios: (1) congressional district boundaries are drawn in a race-blind, nonpartisan manner without complying with the pre-Callais VRA requirements and (2) both parties engage in partisan gerrymandering to maximize their seat shares without considering former VRA protections. Our analysis uses simulation algorithms to generate alternative redistricting plans under these scenarios while satisfying traditional redistricting principles and state-specific criteria. First, we show that in aggregate the pre-Callais interpretation of the VRA created similar levels of minority representation to race-blind nonpartisan redistricting, suggesting that the VRA did not create large partisan advantages. Next, we show that if states continue to aggressively gerrymander, the Callais decision is likely to benefit the Republican Party and reduce minority representation in Congress. The greatest reductions in minority representation occur in Southern states with large and geographically concentrated Black populations. Finally, these gerrymandered plans further reduce the already low levels of electoral competition in congressional elections by 24 seats on average."
 
 - title: "Intra-Partisan Gerrymandering"
@@ -222,7 +222,7 @@
 - title: "Comment: The Essential Role of Policy Evaluation for the 2020 Census Disclosure Avoidance System"
   section: publications
   categories: [census]
-  authors: "with Shiro Kuriwaki, Cory McCartan, Evan T. R. Rosenman, and Tyler Simko"
+  authors: "with Shiro Kuriwaki, Cory McCartan, Evan T. R. Rosenman, Tyler Simko, and Kosuke Imai"
   journal: "Harvard Data Science Review"
   year: "2023"
   url: "https://hdsr.mitpress.mit.edu/pub/6ffzuq19/release/1"
@@ -266,7 +266,7 @@
 - title: "The use of differential privacy for census data and its impact on redistricting: The case of the 2020 U.S. Census"
   section: publications
   categories: [census, redistricting]
-  authors: "with Shiro Kuriwaki, Cory McCartan, Evan T. R. Rosenman, and Tyler Simko"
+  authors: "with Shiro Kuriwaki, Cory McCartan, Evan T. R. Rosenman, Tyler Simko, and Kosuke Imai"
   journal: "Science Advances"
   year: "2021"
   url: "https://www.science.org/doi/10.1126/sciadv.abk3283"
